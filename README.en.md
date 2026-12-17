@@ -1,0 +1,71 @@
+# Doral-Plain-Voice
+
+[中文](./README.md) | English
+
+A universal, zero-dependency Agent Skill for natural Chinese and English writing. Designed to remove mechanical AI-writing patterns without flattening the author's voice, relying on rigid banned-word lists, or inventing facts.
+
+## Why Doral-Plain-Voice
+
+Most "humanizer" prompts fail in two ways:
+1. **Static word blacklists miss deeper patterns**: A draft can avoid every cliché buzzword and still read robotic due to dense binary contrasts, formulaic paragraph bridges, and forced philosophical wrap-ups.
+2. **Aggressive rewriting ruins good prose**: Dumping dozens of style rules into a single rewrite pass causes models to chop smooth sentences, strip concrete details, or fabricate personal anecdotes.
+
+`Doral-Plain-Voice` combines a **Four-Dimension Naturalness Model**, **Genre Exemptions**, **Five Over-Editing Safeguards**, and a **Python Standard-Library Audit Script**.
+
+## Three Modes
+
+| Mode | Example Trigger | Behavior |
+| :--- | :--- | :--- |
+| **Direct Edit (Default)** | "Humanize this draft" / "Make this sound natural" | Audits objective signals, applies minimal targeted edits, re-audits, and returns the revised text + before/after delta |
+| **Audit Only** | "Check if this sounds like AI, don't rewrite yet" | Outputs an ordered, quote-backed diagnostic report tagged by severity (`High Signal` / `Watch` / `Genre-Exempt`) |
+| **Guided Co-Edit** | "Coach me to rewrite this in my own voice" | Asks one focused open question per high-priority passage to uncover real intent before revising |
+
+## Installation
+
+### Option 1: Via `skills` CLI (Recommended)
+
+After pushing to GitHub, replace `<your-username>`:
+
+```bash
+npx skills add <your-username>/Doral-Plain-Voice
+```
+
+### Option 2: Manual Installation
+
+```bash
+git clone https://github.com/<your-username>/Doral-Plain-Voice.git
+cp -R Doral-Plain-Voice/skills/doral-plain-voice ~/.claude/skills/doral-plain-voice
+```
+
+## Bundled Audit Script (Zero Dependencies)
+
+`skills/doral-plain-voice/scripts/text_audit.py` uses only the Python 3 standard library, automatically ignores fenced Markdown code blocks, and supports both Chinese and English sentence cadence.
+
+```bash
+# Audit a single file (add --json for machine-readable output)
+python3 skills/doral-plain-voice/scripts/text_audit.py draft.md
+
+# Compare before and after edits
+python3 skills/doral-plain-voice/scripts/text_audit.py --compare before.md after.md
+```
+
+## Repository Layout
+
+```text
+Doral-Plain-Voice/
+├── README.md
+├── README.en.md
+├── LICENSE
+├── .gitignore
+└── skills/
+    └── doral-plain-voice/
+        ├── SKILL.md
+        ├── references/
+        │   └── signal_guide.md
+        └── scripts/
+            └── text_audit.py
+```
+
+## License
+
+Released under the [MIT License](./LICENSE).
