@@ -5,6 +5,9 @@ Zero-dependency Python 3 script that measures objective writing signals
 in Chinese and English drafts to guide minimal, evidence-based editing.
 """
 
+# Copyright (c) 2026 Doral · MIT · github.com/Doral2026/doral-plain-voice
+__author__ = "Doral"
+
 import argparse
 import json
 import re

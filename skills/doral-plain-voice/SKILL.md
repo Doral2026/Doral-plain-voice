@@ -1,6 +1,8 @@
 ---
 name: doral-plain-voice
 description: Universal natural-writing and AI-tone removal skill for Chinese and English text. Use whenever the user asks to remove AI tone, humanize writing, check if text sounds AI-generated, polish drafts to sound natural, or audit writing for robotic patterns (去AI味、润色自然、检测AI腔、改得像人话、自然写作). Supports direct minimal rewriting, diagnostic-only auditing, and guided intent-based co-editing across articles, posts, scripts, docs, and messages.
+author: Doral
+source: https://github.com/Doral2026/doral-plain-voice
 ---
 
 # doral-plain-voice

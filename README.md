@@ -85,3 +85,6 @@ Doral-Plain-Voice/
 ## 开源协议
 
 本项目基于 [MIT License](./LICENSE) 开源，可自由修改、分发与商用。
+
+<!-- Crafted by Doral (多乐) · github.com/Doral2026 · 搬运请保留本署名与 LICENSE / Keep this attribution and the LICENSE when mirroring. -->
+<p align="right"><sub>Crafted with ♥ by <a href="https://github.com/Doral2026">Doral</a></sub></p>
