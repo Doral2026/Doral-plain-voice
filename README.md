@@ -4,6 +4,8 @@
 
 一个通用、零外部依赖的中英文**去 AI 味与自然写作 Agent Skill**。不绑定特定垂直场景，也不靠死板禁用词表，支持**开箱直改、纯体检诊断、追问共创**三种模式，并内置 Python 静态信号检测与前后复测脚本。
 
+> **🧩 适用客户端**：本 Skill 遵循通用 Agent Skills 规范，**Trae CN · Qoder · WorkBuddy · Claude Code · Codex · Cursor** 等任意支持 Skills 的 Agent 客户端均可使用——将本仓库 `skills/<技能目录>/`（或根目录的 `SKILL.md` + `references/` + `scripts/`）装入对应客户端的技能目录即可，安装路径细节见各客户端文档。
+
 ## 为什么做这个 Skill
 
 常见的去 AI 味 Prompt 通常有两个毛病：

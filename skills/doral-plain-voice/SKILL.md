@@ -7,6 +7,8 @@ source: https://github.com/Doral2026/Doral-plain-voice
 
 # Doral-plain-voice
 
+> ⚙️ Client-agnostic: works in Trae CN / Qoder / WorkBuddy / Claude Code / Codex / Cursor — any client supporting the Agent Skills spec.
+
 Make Chinese or English writing read as clear, direct, and genuinely human without flattening the author's voice or inventing facts.
 
 ## When to Use

@@ -4,6 +4,8 @@
 
 A universal, zero-dependency Agent Skill for natural Chinese and English writing. Designed to remove mechanical AI-writing patterns without flattening the author's voice, relying on rigid banned-word lists, or inventing facts.
 
+> **🧩 Compatible clients**: This skill follows the universal Agent Skills spec and works in **Trae CN, Qoder, WorkBuddy, Claude Code, Codex, Cursor** — any agent client that supports Skills. Load the `skills/<dir>/` folder (or `SKILL.md` + `references/` + `scripts/`) into your client's skills directory.
+
 ## Why Doral-plain-voice
 
 Most "humanizer" prompts fail in two ways:
