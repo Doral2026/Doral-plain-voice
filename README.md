@@ -1,4 +1,4 @@
-# Doral-Plain-Voice
+# Doral-plain-voice
 
 中文 | [English](./README.en.md)
 
@@ -10,7 +10,7 @@
 1. **黑名单词表管不住深层机械感**：就算全文删光了“赋能”“闭环”，密集的“不是 A，而是 B”、段段顺滑的承接词、强行升维的总结，依然一眼就能看出是机器写的。
 2. **规则一多就容易改过头**：把一堆风格要求直接喂给模型一键改稿，模型往往会把原本顺畅的句子硬拆碎、删掉必要细节，甚至编造并不存在的“个人经历”来装作像人。
 
-`Doral-Plain-Voice` 把问题拆成**四维文本自然度模型**，并用**五条防过度改写护栏**管住模型的手。
+`Doral-plain-voice` 把问题拆成**四维文本自然度模型**，并用**五条防过度改写护栏**管住模型的手。
 
 ## 核心能力：三种工作模式
 
@@ -42,14 +42,14 @@
 将仓库上传到你的 GitHub 后，替换 `<your-username>` 即可一键安装到 Claude Code、Codex、Cursor 等兼容 Agent：
 
 ```bash
-npx skills add <your-username>/Doral-Plain-Voice
+npx skills add <your-username>/Doral-plain-voice
 ```
 
 ### 方式二：手动复制到本地 Skills 目录
 
 ```bash
-git clone https://github.com/<your-username>/Doral-Plain-Voice.git
-cp -R Doral-Plain-Voice/skills/doral-plain-voice ~/.claude/skills/doral-plain-voice
+git clone https://github.com/<your-username>/Doral-plain-voice.git
+cp -R Doral-plain-voice/skills/doral-plain-voice ~/.claude/skills/doral-plain-voice
 # 若使用 Codex，可复制到 ~/.codex/skills/doral-plain-voice
 ```
 
@@ -68,7 +68,7 @@ python3 skills/doral-plain-voice/scripts/text_audit.py --compare before.md after
 ## 目录结构
 
 ```text
-Doral-Plain-Voice/
+Doral-plain-voice/
 ├── README.md
 ├── README.en.md
 ├── LICENSE

@@ -1,16 +1,16 @@
-# Doral-Plain-Voice
+# Doral-plain-voice
 
 [中文](./README.md) | English
 
 A universal, zero-dependency Agent Skill for natural Chinese and English writing. Designed to remove mechanical AI-writing patterns without flattening the author's voice, relying on rigid banned-word lists, or inventing facts.
 
-## Why Doral-Plain-Voice
+## Why Doral-plain-voice
 
 Most "humanizer" prompts fail in two ways:
 1. **Static word blacklists miss deeper patterns**: A draft can avoid every cliché buzzword and still read robotic due to dense binary contrasts, formulaic paragraph bridges, and forced philosophical wrap-ups.
 2. **Aggressive rewriting ruins good prose**: Dumping dozens of style rules into a single rewrite pass causes models to chop smooth sentences, strip concrete details, or fabricate personal anecdotes.
 
-`Doral-Plain-Voice` combines a **Four-Dimension Naturalness Model**, **Genre Exemptions**, **Five Over-Editing Safeguards**, and a **Python Standard-Library Audit Script**.
+`Doral-plain-voice` combines a **Four-Dimension Naturalness Model**, **Genre Exemptions**, **Five Over-Editing Safeguards**, and a **Python Standard-Library Audit Script**.
 
 ## Three Modes
 
@@ -27,14 +27,14 @@ Most "humanizer" prompts fail in two ways:
 After pushing to GitHub, replace `<your-username>`:
 
 ```bash
-npx skills add <your-username>/Doral-Plain-Voice
+npx skills add <your-username>/Doral-plain-voice
 ```
 
 ### Option 2: Manual Installation
 
 ```bash
-git clone https://github.com/<your-username>/Doral-Plain-Voice.git
-cp -R Doral-Plain-Voice/skills/doral-plain-voice ~/.claude/skills/doral-plain-voice
+git clone https://github.com/<your-username>/Doral-plain-voice.git
+cp -R Doral-plain-voice/skills/doral-plain-voice ~/.claude/skills/doral-plain-voice
 ```
 
 ## Bundled Audit Script (Zero Dependencies)
@@ -52,7 +52,7 @@ python3 skills/doral-plain-voice/scripts/text_audit.py --compare before.md after
 ## Repository Layout
 
 ```text
-Doral-Plain-Voice/
+Doral-plain-voice/
 ├── README.md
 ├── README.en.md
 ├── LICENSE

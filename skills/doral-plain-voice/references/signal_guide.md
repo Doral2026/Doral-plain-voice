@@ -1,6 +1,6 @@
 # Signal Guide and Genre Exemptions
 
-Reference guide for `doral-plain-voice`. Use these four dimensions to separate real mechanical writing habits from normal human style.
+Reference guide for `Doral-plain-voice`. Use these four dimensions to separate real mechanical writing habits from normal human style.
 
 ## 1. Voice and Friction
 

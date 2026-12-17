@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """
-Doral-Plain-Voice text_audit.py
+Doral-plain-voice text_audit.py
 Zero-dependency Python 3 script that measures objective writing signals
 in Chinese and English drafts to guide minimal, evidence-based editing.
 """
 
-# Copyright (c) 2026 Doral · MIT · github.com/Doral2026/doral-plain-voice
+# Copyright (c) 2026 Doral · MIT · github.com/Doral2026/Doral-plain-voice
 __author__ = "Doral"
 
 import argparse
@@ -239,7 +239,7 @@ def format_report(report: Dict[str, Any], label: str = "Input") -> str:
     s = report["stats"]
     sig = report["signals"]
     lines = [
-        f"=== Doral-Plain-Voice Audit: {label} ({report['language']}) ===",
+        f"=== Doral-plain-voice Audit: {label} ({report['language']}) ===",
         f"Size: {s['cjk_chars']} CJK chars | {s['en_words']} EN words | {s['paragraphs']} paras | {s['sentences']} sents | {s['headings']} headings",
         f"Cadence (info only, do not artificially manipulate): mean={s['mean_sentence_len']}, CV={s['sentence_len_cv']}",
         "Signals: "
@@ -259,7 +259,7 @@ def format_report(report: Dict[str, Any], label: str = "Input") -> str:
 
 
 def format_compare(before: Dict[str, Any], after: Dict[str, Any]) -> str:
-    lines = ["=== Doral-Plain-Voice Before vs After ==="]
+    lines = ["=== Doral-plain-voice Before vs After ==="]
     keys = [
         "contrast_templates",
         "colon_announcements",
@@ -313,7 +313,7 @@ def run_self_test() -> int:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Doral-Plain-Voice objective text signal auditor")
+    parser = argparse.ArgumentParser(description="Doral-plain-voice objective text signal auditor")
     parser.add_argument("file", nargs="?", help="Path to text/markdown file")
     parser.add_argument("--json", action="store_true", help="Output JSON")
     parser.add_argument("--compare", nargs=2, metavar=("BEFORE", "AFTER"), help="Compare before and after files")
