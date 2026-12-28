@@ -1,5 +1,7 @@
 # Doral-plain-voice
 
+**An Agent Skill that removes AI tone and rewrites text like a human — detect, fix, co-write (Chinese & English).**
+
 中文 | [English](./README.en.md)
 
 一个通用、零外部依赖的中英文**去 AI 味与自然写作 Agent Skill**。不绑定特定垂直场景，也不靠死板禁用词表，支持**开箱直改、纯体检诊断、追问共创**三种模式，并内置 Python 静态信号检测与前后复测脚本。
